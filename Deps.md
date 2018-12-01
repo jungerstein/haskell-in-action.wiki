@@ -1,2 +1,3 @@
 deps: 
-  hmatrix
+
+* hmatrix
